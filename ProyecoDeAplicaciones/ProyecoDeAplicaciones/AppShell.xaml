@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ProyecoDeAplicaciones.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:ProyecoDeAplicaciones"
+    Title="ProyecoDeAplicaciones">
+
+    <TabBar>
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+        <ShellContent
+            Title="Sesiones"
+            ContentTemplate="{DataTemplate local:SesionesPage}" />
+        <ShellContent
+            Title="Cambiar imagen"
+            Route="GameImagesPage"
+            ContentTemplate="{DataTemplate local:GameImagesPage}" />
+        <ShellContent
+            Title="Ranking"
+            Route="ScorePage"
+            ContentTemplate="{DataTemplate local:ScorePage}" />
+        <ShellContent
+            Title="Configuración"
+            ContentTemplate="{DataTemplate local:SettingsPage}"
+            Route="SettingsPage" />
+
+
+    </TabBar>
+</Shell>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyecoDeAplicaciones.GameImagesPage"
+             Title="Cambiar Imagen">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Button Text="Agregar Imagen"
+                    Clicked="OnAddImageClicked"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    HeightRequest="45"/>
+
+            <Label Text="Selecciona una imagen"
+                   FontSize="20"
+                   HorizontalOptions="Center"
+                   FontFamily="{DynamicResource SettingsPage}"/>
+
+            <CollectionView x:Name="ImagesCollection"
+                            SelectionMode="Single"
+                            SelectionChanged="ImagesCollection_SelectionChanged">
+
+                <CollectionView.ItemsLayout>
+                    <GridItemsLayout Orientation="Vertical"
+                                     Span="1"/>
+                </CollectionView.ItemsLayout>
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="10"
+                               Margin="5"
+                               BorderColor="Gray"
+                               CornerRadius="10"
+                               HasShadow="True">
+
+                            <VerticalStackLayout Spacing="8">
+
+                                <Image Source="{Binding Url}"
+                                       HeightRequest="120"
+                                       Aspect="AspectFill">
+                                    <Image.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnImageClicked"/>
+                                    </Image.GestureRecognizers>
+                                </Image>
+
+                                <Label Text="{Binding Name}"
+                                       HorizontalOptions="Center"
+                                       FontFamily="{DynamicResource SettingsPage}"/>
+
+                                <HorizontalStackLayout Spacing="10"
+                                                       HorizontalOptions="Center">
+
+                                    <Button Text="Editar"
+                                            BackgroundColor="#2196F3"
+                                            TextColor="White"
+                                            CommandParameter="{Binding}"
+                                            Clicked="OnEditClicked" />
+
+                                    <Button Text="Eliminar"
+                                            BackgroundColor="#E53935"
+                                            TextColor="White"
+                                            CommandParameter="{Binding}"
+                                            Clicked="OnDeleteClicked" />
+
+                                </HorizontalStackLayout>
+
+                            </VerticalStackLayout>
+
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

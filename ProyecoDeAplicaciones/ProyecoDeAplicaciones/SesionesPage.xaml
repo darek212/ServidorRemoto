@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyecoDeAplicaciones.SesionesPage"
+             Title="Sesiones Guardadas">
+
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20">
+
+        <Label Text="Usuarios guardados"
+               FontFamily="{DynamicResource SettingsPage}"
+               FontSize="26"
+               HorizontalOptions="Center" />
+            
+        <Button Text="Cerrar sesión"
+                FontFamily="{DynamicResource SettingsPage}"
+                Clicked="CerrarSesionClicked"
+                BackgroundColor="Blue"
+                TextColor="White"
+                Margin="0,20,0,0" />
+
+        <CollectionView x:Name="ListaUsuarios"
+                        Margin="0,20"
+                        SelectionMode="None">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="15"
+                           Margin="0,10"
+                           CornerRadius="12">
+
+                        <VerticalStackLayout>
+                            <Label Text="{Binding}"
+                                   FontFamily="{DynamicResource SettingsPage}"
+                                   FontSize="22"
+                                   TextColor="Grey" />
+
+                            <HorizontalStackLayout Spacing="15"
+                                                   Margin="0,10,0,0">
+
+                                <Button Text="Editar"
+                                        FontFamily="{DynamicResource SettingsPage}"
+                                        BackgroundColor="#2196F3"
+                                        TextColor="White"
+                                        BindingContext="{Binding}"
+                                        Clicked="EditarClicked"/>
+
+                                <Button Text="Reiniciar"
+                                        FontFamily="{DynamicResource SettingsPage}"
+                                        BackgroundColor="#4CAF50"
+                                        TextColor="White"
+                                        BindingContext="{Binding}"
+                                        Clicked="ReiniciarClicked"/>
+
+                                <Button Text="Eliminar"
+                                        FontFamily="{DynamicResource SettingsPage}"
+                                        BackgroundColor="#F44336"
+                                        TextColor="White"
+                                        BindingContext="{Binding}"
+                                        Clicked="EliminarClicked"/>
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

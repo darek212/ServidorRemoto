@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyecoDeAplicaciones.SettingsPage"
+             Title="Configuración">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Cambiar color de fondo"
+                   FontFamily="{DynamicResource SettingsPage}"
+                   FontSize="20"
+                   HorizontalOptions="Center"/>
+
+            <Button Text="Blanco"
+                    FontFamily="{DynamicResource SettingsPage}"
+                    BackgroundColor="White"
+                    TextColor="Black"
+                    Clicked="CambiarColor"/>
+
+            <Button Text="Gris"
+                    FontFamily="{DynamicResource SettingsPage}"
+                    BackgroundColor="Grey"
+                    TextColor="White"
+                    Clicked="CambiarColor"/>
+
+            <Button Text="Azul"
+                    FontFamily="{DynamicResource SettingsPage}"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    Clicked="CambiarColor"/>
+
+            <Button Text="Rojo"
+                    FontFamily="{DynamicResource SettingsPage}"
+                    BackgroundColor="#E53935"
+                    TextColor="White"
+                    Clicked="CambiarColor"/>
+
+            <Button Text="Verde"
+                    FontFamily="{DynamicResource SettingsPage}"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    Clicked="CambiarColor"/>
+
+            <Label Text="Tipo de letra" FontAttributes="Bold" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Arial" Clicked="Fuente_Clicked"/>
+                <Button Text="Times" Clicked="Fuente_Clicked"/>
+                <Button Text="Courier" Clicked="Fuente_Clicked"/>
+                <Button Text="Verdana" Clicked="Fuente_Clicked"/>
+            </HorizontalStackLayout>
+
+            <Button Text="Aplicar" 
+                    FontFamily="{DynamicResource SettingsPage}"
+                    Clicked="Aplicar_Clicked"
+                    Margin="0,20,0,0"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

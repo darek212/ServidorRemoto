@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyecoDeAplicaciones.Login"
+             Title="Login">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Picker x:Name="PickerUsuarios"
+                Title="Selecciona un usuario guardado"
+                ItemDisplayBinding="{Binding .}"
+                SelectedIndexChanged="UsuarioSeleccionado" />
+        
+        <Label Text="Usuarios recientes"
+               FontFamily="{DynamicResource SettingsPage}"
+               FontSize="20" />
+
+        <Label Text="Ingresa tu usuario"
+               FontFamily="{DynamicResource SettingsPage}"
+               FontSize="24"
+               HorizontalOptions="Center" />
+
+        <Entry x:Name="EntryUsername"
+               FontFamily="{DynamicResource SettingsPage}"
+               Placeholder="Usuario"
+               FontSize="20" />
+
+        <Button Text="Entrar"
+                FontFamily="{DynamicResource SettingsPage}"
+                FontSize="20"
+                Clicked="LoginClicked"/>
+
+        <Label x:Name="LblError"
+               TextColor="Red"
+               FontSize="16"
+               IsVisible="False" />
+
+    </VerticalStackLayout>
+</ContentPage>

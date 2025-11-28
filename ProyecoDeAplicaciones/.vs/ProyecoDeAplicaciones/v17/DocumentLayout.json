@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\colores\\colorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\colores\\colorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\bd\\gameimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\bd\\gameimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\bd\\preferencesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\bd\\preferencesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\bd\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\bd\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\settingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\settingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\gameimageeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\gameimageeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\gameimagepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\gameimagepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\scoreformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\scoreformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\scorepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\scorepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\sesionespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\sesionespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\settingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\settingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\sesionespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\sesionespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\gameimagepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\gameimagepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\gameimageeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\gameimageeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\scorepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\scorepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\bd\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\bd\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\scoreformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\scoreformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\bd\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\bd\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|c:\\users\\danie\\onedrive\\escritorio\\proyecodeaplicaciones_fixed\\proyecodeaplicaciones\\proyecodeaplicaciones\\servicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54576050-A0E8-439E-BD19-765A0E1C09E3}|ProyecoDeAplicaciones\\ProyecoDeAplicaciones.csproj|solutionrelative:proyecodeaplicaciones\\servicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\Login.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\Login.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:07:54.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\AppShell.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\AppShell.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T06:05:39.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PreferencesService.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\PreferencesService.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\BD\\PreferencesService.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\PreferencesService.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\BD\\PreferencesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:10:21.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\DataBaseService.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\BD\\DataBaseService.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\DataBaseService.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\BD\\DataBaseService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T01:54:05.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\MainPage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T04:58:31.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\MainPage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:47:13.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameImage.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\GameImage.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\BD\\GameImage.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\GameImage.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\BD\\GameImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T03:00:04.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ColorHelper.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\Colores\\ColorHelper.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\Colores\\ColorHelper.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\Colores\\ColorHelper.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\Colores\\ColorHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T05:28:33.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\App.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:52:35.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameImageEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImageEditPage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\GameImageEditPage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImageEditPage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\GameImageEditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-22T04:08:07.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SesionesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SesionesPage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\SesionesPage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SesionesPage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\SesionesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T07:35:50.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GameImagePage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImagePage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\GameImagePage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImagePage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\GameImagePage.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T04:11:58.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SettingsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SettingsPage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\SettingsPage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SettingsPage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\SettingsPage.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T05:16:42.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\Login.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\Login.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\Login.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\Login.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-20T03:11:27.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\App.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\App.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\App.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T05:42:36.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ScorePage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScorePage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\ScorePage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScorePage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\ScorePage.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACoAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T05:45:57.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ScoreFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScoreFormPage.xaml",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\ScoreFormPage.xaml",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScoreFormPage.xaml",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\ScoreFormPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T05:48:46.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SesionesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SesionesPage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\SesionesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SesionesPage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\SesionesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:36:12.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GlobalXmlns.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:10:39.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SettingsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SettingsPage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\SettingsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\SettingsPage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\SettingsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T05:17:13.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\MauiProgram.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T03:59:06.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameImagePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImagePage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\GameImagePage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImagePage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\GameImagePage.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:42:53.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GameImageEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImageEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\GameImageEditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\GameImageEditPage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\GameImageEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:33:47.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\AppShell.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:24:16.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\UserSession.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\UserSession.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\UserSession.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T20:28:12.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ScorePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScorePage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\ScorePage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScorePage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\ScorePage.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:46:56.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ScoreFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScoreFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\ScoreFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ScoreFormPage.xaml.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\ScoreFormPage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAjwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:49:30.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\Users.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\BD\\Users.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\Users.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\BD\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:12:46.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Score.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\Score.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\BD\\Score.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\BD\\Score.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\BD\\Score.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:42:10.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ServiceHelper.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ServiceHelper.cs",
+              "RelativeDocumentMoniker": "ProyecoDeAplicaciones\\ServiceHelper.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Escritorio\\ProyecoDeAplicaciones_FIXED\\ProyecoDeAplicaciones\\ProyecoDeAplicaciones\\ServiceHelper.cs",
+              "RelativeToolTip": "ProyecoDeAplicaciones\\ServiceHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:50:22.289Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
